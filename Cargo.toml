@@ -22,7 +22,7 @@ owo-colors = "4"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 serde_path_to_error = "0.1"
-serde-saphyr = "2"
+serde-saphyr = "3"
 base64 = "0.23"
 ring = "0.17"
 # twilight-http 0.17 enables no rustls crypto provider; pick ring (no C
